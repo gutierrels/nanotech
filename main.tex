@@ -1,0 +1,187 @@
+% Trabajo de Nanotecnología - Curso 2025/2026
+% Universitat Politècnica de València
+\documentclass[a4paper, 11pt]{article}
+
+% MÁRGENES DE LAS PÁGINAS
+\usepackage[
+  left   = 2.5cm,
+  right  = 2.5cm,
+  top    = 2.5cm,
+  bottom = 2.5cm,
+]{geometry}
+
+% Idioma
+\usepackage[spanish]{babel}
+
+% Tipografía y codificación (compatible con pdflatex)
+\usepackage[T1]{fontenc}
+\usepackage[utf8]{inputenc}
+\usepackage{tgtermes}                   % Fuente con serifa (estilo Times)
+
+% Interlineado
+\usepackage{setspace}
+\onehalfspacing                         % Interlineado 1.5
+
+% Figuras y tablas
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{caption}
+\usepackage{subcaption}
+
+% Hipervínculos y referencias
+\usepackage[hidelinks]{hyperref}
+
+% Comillas tipográficas (recomendado por biblatex con babel)
+\usepackage{csquotes}
+
+% Bibliografía
+\usepackage[
+  backend=biber,
+  style=numeric,
+  sorting=none,
+]{biblatex}
+\addbibresource{referencias.bib}
+
+% Encabezado y pie de página
+\usepackage{fancyhdr}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\leftmark}
+\fancyhead[R]{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% -----------------------------------------------------------------
+%  DATOS DEL TRABAJO
+% -----------------------------------------------------------------
+\newcommand{\titulo}{Título del Artículo Analizado}
+\newcommand{\miNombre}{Guillermo Gutiérrez Caracuel}
+\newcommand{\miAsignatura}{Nanotecnología}
+\newcommand{\miTitulacion}{Grau en Enginyeria Biomèdica}
+\newcommand{\miUniversidad}{Universitat Politècnica de València}
+\newcommand{\miFacultad}{Escola Tècnica Superior d'Enginyeria Industrial}
+\newcommand{\miCurso}{2025 -- 2026}
+
+% -----------------------------------------------------------------
+\begin{document}
+
+% =====================  PORTADA  =================================
+\begin{titlepage}
+  \centering
+  \vspace*{1cm}
+
+  % Logos
+  \begin{minipage}{0.35\textwidth}
+    \centering
+    \includegraphics[width=3.5cm]{logos-universidad/LogoUPV}
+  \end{minipage}
+  \hfill
+  \begin{minipage}{0.55\textwidth}
+    \centering
+    \includegraphics[width=7cm]{logos-universidad/Logo_ETSII}
+  \end{minipage}
+
+  \vspace{1cm}
+
+  {\large \textsc{\miUniversidad}}\\[0.3cm]
+  {\large \textsc{\miFacultad}}\\[0.3cm]
+  {\normalsize \miTitulacion}
+
+  \vspace{0.5cm}
+  \rule{\textwidth}{1.5pt}
+
+  \vspace{1.5cm}
+  {\LARGE \textbf{\titulo}}
+  \vspace{1.5cm}
+
+  \rule{\textwidth}{1.5pt}
+
+  \vspace{1cm}
+  {\large Trabajo de \miAsignatura}\\[0.5cm]
+  {\large Curso \miCurso}
+
+  \vfill
+
+  {\Large \textbf{\miNombre}}
+
+  \vspace{1.5cm}
+
+  {\large València, \today}
+
+\end{titlepage}
+
+% =====================  CUERPO  ==================================
+
+% ----- Introducción ----------------------------------------------
+\section{Introducción}
+% Describir brevemente de qué va el trabajo y por qué se ha escogido
+% este artículo.  Indicar su relevancia, el factor de impacto de la
+% revista y el número de citas recibidas.
+
+Introducir aquí el contexto y la motivación del trabajo\cite{key} \ldots
+
+
+% ----- Descripción del artículo ----------------------------------
+\section{Descripción del artículo}
+% Resumir y comentar el artículo escogido de forma que sea entendible
+% por un no especialista (en la medida de lo posible).
+
+Describir aquí el contenido del artículo\ldots
+
+\subsection{Técnica empleada}
+% Comentar en particular la técnica de caracterización de la
+% nanoescala, la técnica de nanofabricación o el nano-biosensor
+% descrito en el artículo.
+
+Detallar aquí la técnica relevante del artículo\ldots
+
+\subsection{Importancia para el avance del conocimiento y conexión con el temario}
+% Explicar por qué este trabajo es relevante para el avance del
+% conocimiento en el campo.  Describir también la relación del artículo
+% con alguna de las temáticas vistas en las clases teóricas.
+
+Desarrollar aquí la importancia del artículo para el avance del conocimiento
+y su conexión con el temario de la asignatura\ldots
+
+
+% ----- Comentario / crítica personal -----------------------------
+\section{Comentario y crítica personal}
+% Opinión sobre el artículo, perspectivas de futuro de la tecnología
+% descrita, y posibles implicaciones éticas.
+
+Incluir aquí la opinión personal\ldots
+
+\subsection{Novedad e interés}
+% Comentar qué aspectos novedosos aporta el artículo y por qué
+% resulta de interés para la comunidad científica.
+
+Comentar aquí la novedad y el interés del artículo\ldots
+
+\subsection{Cuestiones éticas y análisis crítico}
+% Reflexionar sobre las implicaciones éticas del trabajo y realizar
+% un análisis crítico de sus fortalezas y limitaciones.
+
+Discutir aquí las cuestiones éticas y el análisis crítico del artículo\ldots
+
+\subsection{Posibles aplicaciones}
+% Describir las posibles aplicaciones prácticas derivadas del trabajo
+% analizado, tanto a corto como a largo plazo.
+
+Describir aquí las posibles aplicaciones del trabajo\ldots
+
+\subsection{Perspectivas y desarrollo futuro}
+% Describir las líneas de investigación futuras que se abren a partir
+% del trabajo analizado y su potencial desarrollo.
+
+Describir aquí las perspectivas y el desarrollo futuro de la tecnología\ldots
+
+
+% ----- Conclusiones ----------------------------------------------
+\section{Conclusiones}
+
+Redactar las conclusiones del trabajo\ldots
+
+
+% ----- Referencias -----------------------------------------------
+\printbibliography[title={Referencias}]
+
+\end{document}
